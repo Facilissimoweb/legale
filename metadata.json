@@ -1,0 +1,6 @@
+{
+  "name": "Studio Legale Corallini Garampi",
+  "description": "Mobile-first web application per lo Studio Legale Corallini Garampi - Consulenza legale, preventivi trasparenti, aree di competenza e prenotazione diretta via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
